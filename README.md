@@ -42,6 +42,6 @@ The game involves investigating locations, interviewing characters, collecting c
 4. Run the program.
 
 ## Team Members
-- Student 1 – [Name]
-- Student 2 – [Name]
-- Student 3 – [Name]
+- Student 1 – Arwa Shoukat
+- Student 2 – Umeed Ali
+
