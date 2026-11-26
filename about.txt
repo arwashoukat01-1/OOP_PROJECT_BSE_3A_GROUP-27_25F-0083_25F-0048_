@@ -1,0 +1,20 @@
+====================================================
+                 THE LOCKER HEIST
+          A Detective Game based on OOP Principles
+====================================================
+
+ABOUT THE GAME
+A wealthy business owner hosted a party at his cottage.
+During the party, a hidden locker behind a bookshelf in
+the Study Room was robbed. Eight people were present.
+One of the seven suspects is the culprit.
+
+YOUR MISSION
+1. Search the seven locations to collect Word 1 letters.
+2. Interview the eight characters to collect Word 2 letters.
+3. Use the Scrabble board to form both secret words.
+4. The two words reveal the culprit's role.
+5. Accuse the correct suspect before turns or credibility run out.
+
+Use the menu to read the rules or view the score board.
+Good luck, Detective!
