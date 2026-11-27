@@ -60,4 +60,4 @@ The game involves investigating locations, interviewing characters, collecting c
 
 - Student 1 – Arwa Shoukat
 - Student 2 – Umeed Ali
-- Student 3 – [Add third member's name]
+
