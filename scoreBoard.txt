@@ -1,0 +1,3 @@
+Detective|Result|Credibility|Turns_Left|Culprit|Date
+A | WIN | 80 | 5 | Partner_2 | 28-11-2026
+Arwa | WIN | 80 | 5 | Guard | 28-11-2026
